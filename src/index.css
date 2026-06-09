@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-border: var(--border);
+  --color-glass: var(--glass);
+}
+
+:root {
+  --primary: #6366f1;        /* Indigo */
+  --primary-dark: #4f46e5;
+  --secondary: #06b6d4;      /* Cyan */
+  --accent: #f59e0b;         /* Amber */
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --border: #e2e8f0;
+  --glass: rgba(255,255,255,0.7);
+}
+
+.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --surface: #1e293b;
+  --surface-alt: #0f172a;
+  --border: #334155;
+  --glass: rgba(30,41,59,0.7);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-card {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Gradient backgrounds for destination categories */
+.bg-gradient-beaches { background: linear-gradient(135deg, #06b6d4, #0ea5e9); }
+.bg-gradient-mountains { background: linear-gradient(135deg, #10b981, #059669); }
+.bg-gradient-historical { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.bg-gradient-temples { background: linear-gradient(135deg, #f97316, #ea580c); }
+.bg-gradient-adventure { background: linear-gradient(135deg, #ef4444, #dc2626); }

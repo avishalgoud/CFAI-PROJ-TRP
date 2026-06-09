@@ -1,0 +1,22 @@
+[
+  {"id":1,"name":"Santorini","country":"Greece","category":"Beaches","rating":4.9,"avgCost":2500,"description":"Iconic white-washed buildings with stunning Aegean views","bestTime":"May–September","image":"beach"},
+  {"id":2,"name":"Machu Picchu","country":"Peru","category":"Historical","rating":4.8,"avgCost":1800,"description":"Ancient Incan citadel set high in the Andes Mountains","bestTime":"April–October","image":"historical"},
+  {"id":3,"name":"Banff National Park","country":"Canada","category":"Mountains","rating":4.9,"avgCost":1500,"description":"Pristine alpine wilderness with turquoise glacial lakes","bestTime":"June–August","image":"mountain"},
+  {"id":4,"name":"Angkor Wat","country":"Cambodia","category":"Temples","rating":4.7,"avgCost":1200,"description":"Magnificent 12th-century temple complex, world's largest religious monument","bestTime":"November–March","image":"temple"},
+  {"id":5,"name":"Queenstown","country":"New Zealand","category":"Adventure","rating":4.8,"avgCost":2000,"description":"Adventure capital of the world with bungee jumping and skiing","bestTime":"Year-round","image":"adventure"},
+  {"id":6,"name":"Amalfi Coast","country":"Italy","category":"Beaches","rating":4.8,"avgCost":2200,"description":"Dramatic coastline with colorful cliffside villages","bestTime":"May–September","image":"beach"},
+  {"id":7,"name":"Mount Fuji","country":"Japan","category":"Mountains","rating":4.9,"avgCost":1600,"description":"Japan's iconic sacred volcano and tallest peak","bestTime":"July–August","image":"mountain"},
+  {"id":8,"name":"Petra","country":"Jordan","category":"Historical","rating":4.8,"avgCost":1400,"description":"Rose-red city half as old as time, carved into rock","bestTime":"March–May","image":"historical"},
+  {"id":9,"name":"Bagan","country":"Myanmar","category":"Temples","rating":4.7,"avgCost":1000,"description":"Ancient city with over 2,000 Buddhist temples and pagodas","bestTime":"October–February","image":"temple"},
+  {"id":10,"name":"Patagonia","country":"Chile/Argentina","category":"Adventure","rating":4.9,"avgCost":2800,"description":"Wild frontier at the end of the world with dramatic landscapes","bestTime":"November–March","image":"adventure"},
+  {"id":11,"name":"Maldives","country":"Maldives","category":"Beaches","rating":5.0,"avgCost":4000,"description":"Paradise atolls with crystal-clear waters and overwater bungalows","bestTime":"November–April","image":"beach"},
+  {"id":12,"name":"Dolomites","country":"Italy","category":"Mountains","rating":4.8,"avgCost":1800,"description":"Dramatic UNESCO-listed mountain range in northeastern Italy","bestTime":"June–September","image":"mountain"},
+  {"id":13,"name":"Colosseum","country":"Italy","category":"Historical","rating":4.7,"avgCost":1500,"description":"Iconic ancient amphitheater in the heart of Rome","bestTime":"Year-round","image":"historical"},
+  {"id":14,"name":"Borobudur","country":"Indonesia","category":"Temples","rating":4.6,"avgCost":900,"description":"9th-century Mahayana Buddhist temple, world's largest","bestTime":"April–October","image":"temple"},
+  {"id":15,"name":"Interlaken","country":"Switzerland","category":"Adventure","rating":4.8,"avgCost":3000,"description":"Extreme sports hub nestled between two lakes in the Swiss Alps","bestTime":"June–September","image":"adventure"},
+  {"id":16,"name":"Phi Phi Islands","country":"Thailand","category":"Beaches","rating":4.7,"avgCost":1100,"description":"Stunning limestone cliffs and emerald waters","bestTime":"November–April","image":"beach"},
+  {"id":17,"name":"Pamukkale","country":"Turkey","category":"Historical","rating":4.6,"avgCost":1000,"description":"Natural travertine terraces of calcium-rich thermal waters","bestTime":"April–October","image":"historical"},
+  {"id":18,"name":"Mount Kilimanjaro","country":"Tanzania","category":"Mountains","rating":4.9,"avgCost":2500,"description":"Africa's highest peak and world's tallest free-standing mountain","bestTime":"January–March","image":"mountain"},
+  {"id":19,"name":"Tikal","country":"Guatemala","category":"Temples","rating":4.7,"avgCost":1300,"description":"Ancient Maya city deep in the jungle","bestTime":"March–May","image":"temple"},
+  {"id":20,"name":"Cappadocia","country":"Turkey","category":"Adventure","rating":4.9,"avgCost":1400,"description":"Surreal landscape of fairy chimneys perfect for hot air ballooning","bestTime":"April–June","image":"adventure"}
+]
